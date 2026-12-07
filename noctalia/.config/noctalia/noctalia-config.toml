@@ -113,7 +113,7 @@ widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-widget-00000000000000
         show_week_numbers = false
 
 [nightlight]
-enabled = true
+enabled = false
 
 [plugin_settings."ashur-d/wallpaper-widget"]
 close_on_apply = true
@@ -162,13 +162,13 @@ wallpaper_scheme = "m3-tonal-spot"
 directory = "/home/nik/Pictures/Wallpapers"
 
     [wallpaper.default]
-    path = "/home/nik/Pictures/Wallpapers/Paris_Texas_1.png"
+    path = "/home/nik/Pictures/Wallpapers/Fantastic_Mr_Fox_1.png"
 
     [wallpaper.last]
-    path = "/home/nik/Pictures/Wallpapers/Paris_Texas_1.png"
+    path = "/home/nik/Pictures/Wallpapers/Fantastic_Mr_Fox_1.png"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/nik/Pictures/Wallpapers/Paris_Texas_1.png"
+    path = "/home/nik/Pictures/Wallpapers/Fantastic_Mr_Fox_1.png"
 
 [weather]
 unit = "imperial"

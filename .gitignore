@@ -1,0 +1,6 @@
+.config/kitty/themes
+
+fish_variables
+lazy-lock.json
+matugen.lua
+base16.lua

@@ -2,8 +2,13 @@
 enable_overdrive = true
 
 [bar.default]
+auto_hide_reserve_space = true
+capsule = true
+capsule_border = "on_primary"
 center = [ "media", "clock" ]
 end = [ "tray", "notifications", "clipboard", "volume", "brightness", "battery", "control-center", "session" ]
+font_family = "Hack Nerd Font"
+font_weight = 400
 start = [ "launcher", "widget", "widget_2", "wallpaper", "workspaces" ]
 
 [desktop_widgets]

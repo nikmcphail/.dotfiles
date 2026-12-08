@@ -84,6 +84,9 @@ PACMAN_PACKAGES=(
   # Git is required to clone Paru and for Neovim plugin bootstrap
   git
 
+  # GNU Stow
+  stow
+
   # CachyOS utility
   cachyos-rate-mirrors
 )

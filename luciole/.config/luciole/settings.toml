@@ -1,0 +1,12 @@
+schema_version = 1
+
+[browser]
+always_show_full_path = true
+background_opacity = 0.8
+chooser_hidden_last = true
+chooser_show_hidden = true
+hidden_last = true
+show_hidden = true
+show_items_column = true
+single_window = true
+view_mode = "list"

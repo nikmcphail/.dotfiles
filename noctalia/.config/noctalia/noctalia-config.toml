@@ -40,9 +40,9 @@ dnd = true
 fingerprint = false
 
 [lockscreen_widgets]
-enabled = true
+enabled = false
 schema_version = 2
-widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-widget-0000000000000001", "lockscreen-widget-0000000000000002" ]
+widget_order = [ "lockscreen-login-box@eDP-1" ]
 
     [lockscreen_widgets.grid]
     cell_size = 16
@@ -53,7 +53,7 @@ widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-widget-00000000000000
     box_height = 196.0
     box_width = 810.0
     cx = 768.0
-    cy = 887.2000122070312
+    cy = 778.0
     output = "eDP-1"
     placement_height = 960.0
     placement_width = 1536.0
@@ -134,6 +134,7 @@ enabled = [ "ashur-d/wallpaper-widget", "yuuto/arch-updater" ]
 
 [shell]
 font_family = "Hack Nerd Font"
+polkit_agent = true
 screen_time_enabled = true
 telemetry_enabled = true
 umbriel_overview_close_on_launch_enabled = true
@@ -167,13 +168,13 @@ wallpaper_scheme = "m3-tonal-spot"
 directory = "/home/nik/Pictures/Wallpapers"
 
     [wallpaper.default]
-    path = "/home/nik/Pictures/Wallpapers/Fantastic_Mr_Fox_1.png"
+    path = "/home/nik/Pictures/Wallpapers/Paris_Texas_3.png"
 
     [wallpaper.last]
-    path = "/home/nik/Pictures/Wallpapers/Fantastic_Mr_Fox_1.png"
+    path = "/home/nik/Pictures/Wallpapers/Paris_Texas_3.png"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/nik/Pictures/Wallpapers/Fantastic_Mr_Fox_1.png"
+    path = "/home/nik/Pictures/Wallpapers/Paris_Texas_3.png"
 
 [weather]
 unit = "imperial"

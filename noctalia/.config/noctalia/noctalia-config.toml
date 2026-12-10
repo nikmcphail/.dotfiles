@@ -5,7 +5,7 @@ enable_overdrive = true
 auto_hide_reserve_space = true
 capsule = true
 capsule_border = "on_primary"
-center = [ "media", "clock" ]
+center = [ "bar", "clock" ]
 end = [ "tray", "notifications", "clipboard", "volume", "brightness", "battery", "control-center", "session" ]
 font_family = "Hack Nerd Font"
 font_weight = 400
@@ -130,15 +130,19 @@ config_review = false
 show_activity_graph = true
 
 [plugins]
-enabled = [ "ashur-d/wallpaper-widget", "yuuto/arch-updater" ]
+enabled = [ "ashur-d/wallpaper-widget", "yuuto/arch-updater", "noctalia/lyrics" ]
 
 [shell]
+avatar_path = "/home/nik/Pictures/Wallpapers/La_Haine_2.png"
 font_family = "Hack Nerd Font"
 polkit_agent = true
 screen_time_enabled = true
 telemetry_enabled = true
 umbriel_overview_close_on_launch_enabled = true
 umbriel_overview_type_to_launch_enabled = true
+
+    [shell.greeter_sync]
+    auto_sync = true
 
     [shell.launcher]
     default_view = "all"
@@ -162,22 +166,28 @@ wallpaper_scheme = "m3-tonal-spot"
 
     [theme.templates]
     builtin_ids = [ "gtk3", "gtk4", "kitty", "luciole", "qt", "umbriel" ]
-    community_ids = [ "discord", "neovim" ]
+    community_ids = [ "discord", "gimp", "neovim" ]
 
 [wallpaper]
 directory = "/home/nik/Pictures/Wallpapers"
 
     [wallpaper.default]
-    path = "/home/nik/Pictures/Wallpapers/Paris_Texas_3.png"
+    path = "/home/nik/Pictures/Wallpapers/There_Will_Be_Blood_3.png"
 
     [wallpaper.last]
-    path = "/home/nik/Pictures/Wallpapers/Paris_Texas_3.png"
+    path = "/home/nik/Pictures/Wallpapers/There_Will_Be_Blood_3.png"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/nik/Pictures/Wallpapers/Paris_Texas_3.png"
+    path = "/home/nik/Pictures/Wallpapers/There_Will_Be_Blood_3.png"
 
 [weather]
 unit = "imperial"
+
+[widget.bar]
+auto_size = true
+show_tooltip = false
+type = "noctalia/lyrics:bar"
+width = 200
 
 [widget.media]
 hide_when_idle = true

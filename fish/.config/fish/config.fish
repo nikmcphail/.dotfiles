@@ -1,5 +1,5 @@
 function fish_greeting
-  fastfetch -c examples/8
+    fastfetch -c examples/8
 end
 
 set -x MANROFFOPT -c
@@ -22,6 +22,14 @@ alias l.="eza -a | rg -e '^\.'"
 
 # Alias cat to bat
 alias cat='bat'
+
+# Alias grep to ripgrep
+alias grep='rg'
+
+# Git aliases
+alias gs='git status'
+alias gc='git commit -m'
+alias gp='git push'
 
 alias update='sudo cachyos-rate-mirrors && sudo pacman -Syu'
 alias mirror='sudo cachyos-rate-mirrors'

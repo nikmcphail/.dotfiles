@@ -13,11 +13,13 @@ return {
 					{ mode = "n", keys = "]" },
 					{ mode = { "n", "x" }, keys = "g" },
 					{ mode = { "n", "x" }, keys = '"' },
+					{ mode = "n", keys = "f" },
 				},
 				clues = {
 					miniclue.gen_clues.square_brackets(),
 					miniclue.gen_clues.g(),
 					miniclue.gen_clues.registers(),
+					{ mode = "n", keys = "<Leader>f", desc = "+Find" },
 				},
 			})
 		end,

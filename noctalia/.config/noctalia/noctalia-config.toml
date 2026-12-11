@@ -171,14 +171,17 @@ wallpaper_scheme = "m3-tonal-spot"
 [wallpaper]
 directory = "/home/nik/Pictures/Wallpapers"
 
+    [wallpaper.automation]
+    enabled = true
+
     [wallpaper.default]
-    path = "/home/nik/Pictures/Wallpapers/There_Will_Be_Blood_3.png"
+    path = "/home/nik/Pictures/Wallpapers/Fear_And_Loathing_In_Las_Vegas_2.png"
 
     [wallpaper.last]
-    path = "/home/nik/Pictures/Wallpapers/There_Will_Be_Blood_3.png"
+    path = "/home/nik/Pictures/Wallpapers/Fear_And_Loathing_In_Las_Vegas_2.png"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/nik/Pictures/Wallpapers/There_Will_Be_Blood_3.png"
+    path = "/home/nik/Pictures/Wallpapers/Fear_And_Loathing_In_Las_Vegas_2.png"
 
 [weather]
 unit = "imperial"

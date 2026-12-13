@@ -165,7 +165,7 @@ source = "wallpaper"
 wallpaper_scheme = "m3-tonal-spot"
 
     [theme.templates]
-    builtin_ids = [ "btop", "cava", "gtk3", "gtk4", "kitty", "luciole", "qt", "umbriel" ]
+    builtin_ids = [ "btop", "cava", "gtk3", "gtk4", "kitty", "luciole", "niri", "qt" ]
     community_ids = [ "discord", "gimp", "neovim" ]
 
 [wallpaper]
@@ -175,13 +175,13 @@ directory = "/home/nik/Pictures/Wallpapers"
     enabled = true
 
     [wallpaper.default]
-    path = "/home/nik/Pictures/Wallpapers/Blade_Runner_2049_1.png"
+    path = "/home/nik/Pictures/Wallpapers/Blade_Runner_2049_3.png"
 
     [wallpaper.last]
-    path = "/home/nik/Pictures/Wallpapers/Blade_Runner_2049_1.png"
+    path = "/home/nik/Pictures/Wallpapers/Blade_Runner_2049_3.png"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/nik/Pictures/Wallpapers/Blade_Runner_2049_1.png"
+    path = "/home/nik/Pictures/Wallpapers/Blade_Runner_2049_3.png"
 
 [weather]
 unit = "imperial"

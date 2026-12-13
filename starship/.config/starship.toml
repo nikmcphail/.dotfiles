@@ -124,7 +124,8 @@ format = '\[[$symbol($version)]($style)\]'
 format = '\[[$symbol$branch]($style)\]'
 
 [hostname]
-format = '\[[$ssh_symbol($hostname)]($style)\] '
+ssh_only = false
+format = '@[$hostname$ssh_symbol]($style) '
 
 [java]
 format = '\[[$symbol($version)]($style)\]'
@@ -280,7 +281,8 @@ format = '\[[$time]($style)\]'
 format = '\[[$symbol($version)]($style)\]'
 
 [username]
-format = '\[[$user]($style)\]'
+show_always = true
+format = '[$user]($style)'
 
 [vagrant]
 format = '\[[$symbol($version)]($style)\]'

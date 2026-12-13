@@ -12,7 +12,7 @@ center = [ "media", "clock" ]
 end = [ "tray", "notifications", "clipboard", "volume", "brightness", "battery", "control-center", "session" ]
 font_family = "Hack Nerd Font"
 font_weight = 400
-start = [ "launcher", "widget", "widget_2", "wallpaper", "workspaces" ]
+start = [ "launcher", "widget", "widget_2", "wallpaper", "workspaces", "caffeine", "network_rx" ]
 
 [desktop_widgets]
 enabled = false
@@ -136,7 +136,7 @@ show_activity_graph = true
 enabled = [ "ashur-d/wallpaper-widget", "yuuto/arch-updater" ]
 
 [shell]
-avatar_path = "/home/nik/Pictures/Wallpapers/La_Haine_2.png"
+avatar_path = "/home/nik/Pictures/Wallpapers/Fear_And_Loathing_In_Las_Vegas_2.png"
 font_family = "Hack Nerd Font"
 polkit_agent = true
 screen_time_enabled = true
@@ -152,8 +152,11 @@ umbriel_overview_type_to_launch_enabled = true
 
     [shell.panel]
     border_width = 0.0
+    clipboard_placement = "attached"
+    clipboard_position = "auto"
     launcher_placement = "attached"
     launcher_position = "top_left"
+    open_near_click_clipboard = true
     open_near_click_control_center = true
     open_near_click_launcher = true
 
@@ -163,6 +166,7 @@ umbriel_overview_type_to_launch_enabled = true
     skip_annotate_on_copy_save = true
 
 [theme]
+community_palette = "Oxocarbon"
 mode = "dark"
 source = "wallpaper"
 wallpaper_scheme = "m3-tonal-spot"
@@ -178,13 +182,13 @@ directory = "/home/nik/Pictures/Wallpapers"
     enabled = true
 
     [wallpaper.default]
-    path = "/home/nik/Pictures/Wallpapers/Babylon_3.png"
+    path = "/home/nik/Pictures/Wallpapers/Fear_And_Loathing_In_Las_Vegas_1.png"
 
     [wallpaper.last]
-    path = "/home/nik/Pictures/Wallpapers/Babylon_3.png"
+    path = "/home/nik/Pictures/Wallpapers/Fear_And_Loathing_In_Las_Vegas_1.png"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/nik/Pictures/Wallpapers/Babylon_3.png"
+    path = "/home/nik/Pictures/Wallpapers/Fear_And_Loathing_In_Las_Vegas_1.png"
 
 [weather]
 unit = "imperial"
@@ -199,6 +203,10 @@ width = 200
 hide_when_idle = true
 hide_when_no_media = true
 title_scroll = "on_hover"
+
+[widget.network_rx]
+show_value = false
+visualization = "graph"
 
 [widget.widget]
 type = "cero800/arch-audit:widget"

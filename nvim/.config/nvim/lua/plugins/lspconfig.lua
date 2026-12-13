@@ -11,6 +11,7 @@ return {
 			"fish_lsp",
 			"bashls",
 			"stylua",
+			"rust_analyzer",
 		},
 		automatic_installations = true,
 	},

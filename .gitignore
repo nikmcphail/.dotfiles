@@ -1,6 +1,7 @@
 kitty/.config/kitty/themes/
 luciole/.config/luciole/colors.toml
 umbriel/.config/umbriel/noctalia.toml
+niri/.config/niri/noctalia.kdl
 
 fish_variables
 lazy-lock.json

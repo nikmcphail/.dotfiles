@@ -1,6 +1,9 @@
 [audio]
 enable_overdrive = true
 
+[backdrop]
+enabled = true
+
 [bar.default]
 auto_hide_reserve_space = true
 capsule = true
@@ -175,13 +178,13 @@ directory = "/home/nik/Pictures/Wallpapers"
     enabled = true
 
     [wallpaper.default]
-    path = "/home/nik/Pictures/Wallpapers/Blade_Runner_2049_3.png"
+    path = "/home/nik/Pictures/Wallpapers/Babylon_3.png"
 
     [wallpaper.last]
-    path = "/home/nik/Pictures/Wallpapers/Blade_Runner_2049_3.png"
+    path = "/home/nik/Pictures/Wallpapers/Babylon_3.png"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/nik/Pictures/Wallpapers/Blade_Runner_2049_3.png"
+    path = "/home/nik/Pictures/Wallpapers/Babylon_3.png"
 
 [weather]
 unit = "imperial"

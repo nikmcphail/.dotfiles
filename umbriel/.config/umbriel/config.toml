@@ -117,7 +117,7 @@ follows_focus = true
 "Mod+W" = { action = "window-close", repeat = false }
 "Mod+Escape" = "session-quit"
 "Mod+Shift+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
-"Mod+Shift+L" = "spawn noctalia msg session lock"
+"Mod+Alt+L" = "spawn noctalia msg session lock"
 "Mod+Shift+Slash" = "spawn noctalia msg panel-toggle soul/umbriel-keybinds:panel"
 
 # Media, volume and brightness keys from any input device, routed through the

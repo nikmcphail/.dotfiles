@@ -24,4 +24,9 @@ return {
 			})
 		end,
 	},
+	{
+		"nvim-mini/mini.tabline",
+		version = false,
+		opts = {},
+	},
 }

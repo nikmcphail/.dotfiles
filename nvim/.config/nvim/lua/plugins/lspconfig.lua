@@ -1,18 +1,30 @@
 return {
 	"mason-org/mason-lspconfig.nvim",
+	lazy = false,
 	event = { "BufReadPre", "BufNewFile" },
 	dependencies = {
-		"mason-org/mason.nvim",
+		{ "mason-org/mason.nvim", opts = {} },
 		"neovim/nvim-lspconfig",
+		"WhoIsSethDaniel/mason-tool-installer.nvim",
 	},
-	opts = {
-		ensure_installed = {
-			"lua_ls",
-			"fish_lsp",
-			"bashls",
-			"stylua",
-			"rust_analyzer",
-		},
-		automatic_installations = true,
-	},
+	config = function()
+		require("mason-lspconfig").setup({
+			ensure_installed = {
+				"lua_ls",
+				"fish_lsp",
+				"bashls",
+				"rust_analyzer",
+			},
+			automatic_installation = true,
+		})
+
+		require("mason-tool-installer").setup({
+			ensure_installed = {
+				"stylua",
+				"gersemi",
+				"clang-format",
+			},
+			run_on_start = true,
+		})
+	end,
 }

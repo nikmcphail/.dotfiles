@@ -7,6 +7,10 @@ return {
 	opts = {
 		formatters_by_ft = {
 			lua = { "stylua" },
+			cmake = { "gersemi" },
+			c = { "clang-format" },
+			cpp = { "clang-format" },
+			rust = { "rust-analyzer" },
 		},
 		default_format_opts = {
 			lsp_format = "fallback",

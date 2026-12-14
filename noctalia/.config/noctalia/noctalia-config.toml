@@ -12,7 +12,7 @@ center = [ "media", "clock" ]
 end = [ "tray", "notifications", "clipboard", "volume", "brightness", "battery", "control-center", "session" ]
 font_family = "Hack Nerd Font"
 font_weight = 400
-start = [ "launcher", "widget", "widget_2", "wallpaper", "workspaces", "caffeine", "network_rx" ]
+start = [ "launcher", "widget_2", "wallpaper", "workspaces", "caffeine" ]
 
 [desktop_widgets]
 enabled = false
@@ -140,7 +140,7 @@ avatar_path = "/home/nik/Pictures/Wallpapers/Fear_And_Loathing_In_Las_Vegas_2.pn
 font_family = "Hack Nerd Font"
 polkit_agent = true
 screen_time_enabled = true
-telemetry_enabled = true
+telemetry_enabled = false
 umbriel_overview_close_on_launch_enabled = true
 umbriel_overview_type_to_launch_enabled = true
 
@@ -172,7 +172,7 @@ source = "wallpaper"
 wallpaper_scheme = "m3-tonal-spot"
 
     [theme.templates]
-    builtin_ids = [ "btop", "cava", "gtk3", "gtk4", "kitty", "luciole", "niri", "qt" ]
+    builtin_ids = [ "btop", "cava", "gtk3", "gtk4", "kitty", "luciole", "qt", "umbriel" ]
     community_ids = [ "discord", "gimp", "neovim" ]
 
 [wallpaper]
@@ -182,13 +182,13 @@ directory = "/home/nik/Pictures/Wallpapers"
     enabled = true
 
     [wallpaper.default]
-    path = "/home/nik/Pictures/Wallpapers/Fear_And_Loathing_In_Las_Vegas_1.png"
+    path = "/home/nik/Pictures/Wallpapers/Fear_And_Loathing_In_Las_Vegas_2.png"
 
     [wallpaper.last]
-    path = "/home/nik/Pictures/Wallpapers/Fear_And_Loathing_In_Las_Vegas_1.png"
+    path = "/home/nik/Pictures/Wallpapers/Fear_And_Loathing_In_Las_Vegas_2.png"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/nik/Pictures/Wallpapers/Fear_And_Loathing_In_Las_Vegas_1.png"
+    path = "/home/nik/Pictures/Wallpapers/Fear_And_Loathing_In_Las_Vegas_2.png"
 
 [weather]
 unit = "imperial"

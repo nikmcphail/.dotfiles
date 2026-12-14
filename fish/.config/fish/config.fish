@@ -31,6 +31,7 @@ alias gs='git status'
 alias gc='git commit -m'
 alias gp='git push'
 alias ga='git add'
+alias gd='git diff'
 
 alias update='sudo cachyos-rate-mirrors && sudo pacman -Syu'
 alias mirror='sudo cachyos-rate-mirrors'

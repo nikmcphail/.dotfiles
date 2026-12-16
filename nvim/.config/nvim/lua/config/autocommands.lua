@@ -1,16 +1,21 @@
+-- Return cursor to last position in buffer
 vim.api.nvim_create_autocmd("BufReadPost", {
-	group = vim.api.nvim_create_augroup("RestoreCursor", { clear = true }),
 	callback = function(args)
-		local exclude = { "gitcommit", "gitrebase" }
-		if vim.tbl_contains(exclude, vim.bo[args.buf].filetype) then
-			return
-		end
-
 		local mark = vim.api.nvim_buf_get_mark(args.buf, '"')
 		local line_count = vim.api.nvim_buf_line_count(args.buf)
 		if mark[1] > 0 and mark[1] <= line_count then
 			vim.cmd('normal! g`"zz')
-			vim.notify("Restored cursor position.", vim.log.levels.INFO)
 		end
+	end,
+})
+
+-- Highlight on yank
+vim.api.nvim_create_autocmd("TextYankPost", {
+	desc = "Highlight yanked text",
+	callback = function()
+		vim.hl.hl_op({
+			higroup = "IncSearch",
+			timeout = 40,
+		})
 	end,
 })

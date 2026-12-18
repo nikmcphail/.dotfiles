@@ -43,9 +43,9 @@ dnd = true
 fingerprint = false
 
 [lockscreen_widgets]
-enabled = false
+enabled = true
 schema_version = 2
-widget_order = [ "lockscreen-login-box@eDP-1" ]
+widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-widget-0000000000000001", "lockscreen-widget-0000000000000002" ]
 
     [lockscreen_widgets.grid]
     cell_size = 16
@@ -82,10 +82,10 @@ widget_order = [ "lockscreen-login-box@eDP-1" ]
         show_weather = true
 
     [lockscreen_widgets.widget.lockscreen-widget-0000000000000001]
-    box_height = 256.0
-    box_width = 448.0
-    cx = 288.0
-    cy = 288.0
+    box_height = 384.0
+    box_width = 576.0
+    cx = 768.0
+    cy = 336.0
     output = "eDP-1"
     placement_height = 960.0
     placement_width = 1536.0
@@ -93,24 +93,25 @@ widget_order = [ "lockscreen-login-box@eDP-1" ]
     type = "clock"
 
         [lockscreen_widgets.widget.lockscreen-widget-0000000000000001.settings]
-        background = true
+        background = false
         background_opacity = 0.17
         clock_style = "digital"
         format = "{:%H:%M:%S}"
+        shadow = true
 
     [lockscreen_widgets.widget.lockscreen-widget-0000000000000002]
-    box_height = 384.0
-    box_width = 640.0
-    cx = 1152.0
-    cy = 352.0
+    box_height = 192.0
+    box_width = 256.0
+    cx = 768.0
+    cy = 512.0
     output = "eDP-1"
     placement_height = 960.0
     placement_width = 1536.0
     rotation = 0.0
-    type = "calendar"
+    type = "weather"
 
         [lockscreen_widgets.widget.lockscreen-widget-0000000000000002.settings]
-        background = true
+        background = false
         background_color = "surface"
         background_opacity = 0.17
         background_padding = 10
@@ -118,6 +119,7 @@ widget_order = [ "lockscreen-login-box@eDP-1" ]
         font_family = ""
         show_events = false
         show_events_location = false
+        show_forecast = true
         show_week_numbers = false
 
 [nightlight]
@@ -177,18 +179,19 @@ wallpaper_scheme = "m3-tonal-spot"
 
 [wallpaper]
 directory = "/home/nik/Pictures/Wallpapers"
+transition = [ "crt" ]
 
     [wallpaper.automation]
-    enabled = true
+    enabled = false
 
     [wallpaper.default]
-    path = "/home/nik/Pictures/Wallpapers/Oppenheimer_5.png"
+    path = "/home/nik/Pictures/Wallpapers/Howls_Moving_Castle_3.png"
 
     [wallpaper.last]
-    path = "/home/nik/Pictures/Wallpapers/Oppenheimer_5.png"
+    path = "/home/nik/Pictures/Wallpapers/Howls_Moving_Castle_3.png"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/nik/Pictures/Wallpapers/Oppenheimer_5.png"
+    path = "/home/nik/Pictures/Wallpapers/Howls_Moving_Castle_3.png"
 
 [weather]
 unit = "imperial"

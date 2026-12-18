@@ -1,0 +1,3 @@
+# [theme.templates.user.actone]
+# input_path = "$XDG_CONFIG_HOME/noctalia/templates/noctalia.actheme"
+# output_path = "$XDG_CONFIG_HOME/actone/noctalia.actheme"

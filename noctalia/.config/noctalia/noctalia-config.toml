@@ -165,8 +165,12 @@ notify_on_change = false
 wallpaper_dir = "/home/nik/Pictures/Wallpapers"
 
 [plugin_settings."yuuto/arch-updater"]
+auto_check_hours = 3
+check_arch_news = false
 config_review = false
+notify_on_updates = false
 show_activity_graph = true
+show_changelog_after_update = false
 
 [plugins]
 enabled = [ "ashur-d/wallpaper-widget", "yuuto/arch-updater", "soul/umbriel-keybinds" ]
@@ -223,13 +227,13 @@ transition = [ "crt" ]
     enabled = false
 
     [wallpaper.default]
-    path = "/home/nik/Pictures/Wallpapers/Blade_Runner_2049_1.png"
+    path = "/home/nik/Pictures/Wallpapers/Y_Tu_Mama_Tambien_3.png"
 
     [wallpaper.last]
-    path = "/home/nik/Pictures/Wallpapers/Blade_Runner_2049_1.png"
+    path = "/home/nik/Pictures/Wallpapers/Y_Tu_Mama_Tambien_3.png"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/nik/Pictures/Wallpapers/Blade_Runner_2049_1.png"
+    path = "/home/nik/Pictures/Wallpapers/Y_Tu_Mama_Tambien_3.png"
 
 [weather]
 unit = "imperial"

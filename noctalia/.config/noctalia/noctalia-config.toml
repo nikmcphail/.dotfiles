@@ -165,7 +165,7 @@ notify_on_change = false
 wallpaper_dir = "/home/nik/Pictures/Wallpapers"
 
 [plugin_settings."yuuto/arch-updater"]
-auto_check_hours = 3
+auto_check_hours = 1
 check_arch_news = false
 config_review = false
 notify_on_updates = false
@@ -227,13 +227,13 @@ transition = [ "crt" ]
     enabled = false
 
     [wallpaper.default]
-    path = "/home/nik/Pictures/Wallpapers/Y_Tu_Mama_Tambien_3.png"
+    path = "/home/nik/Pictures/Wallpapers/Dune_Part_Two_1.png"
 
     [wallpaper.last]
-    path = "/home/nik/Pictures/Wallpapers/Y_Tu_Mama_Tambien_3.png"
+    path = "/home/nik/Pictures/Wallpapers/Dune_Part_Two_1.png"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/nik/Pictures/Wallpapers/Y_Tu_Mama_Tambien_3.png"
+    path = "/home/nik/Pictures/Wallpapers/Dune_Part_Two_1.png"
 
 [weather]
 unit = "imperial"

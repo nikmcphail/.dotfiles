@@ -1,10 +1,13 @@
 {
-  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+  "$schema": "https://github.com",
   "logo": {
     "type": "small",
+    "padding": {
+      "top": 1,
+    },
   },
   "display": {
-    "separator": " ",
+    "separator": "",
     "color": {
       "keys": "magenta",
     },
@@ -13,30 +16,75 @@
       "maxPrefix": "MB",
     },
     "key": {
-      "type": "icon",
+      "type": "string",
+      "width": 5,
     },
+    "constants": [
+      "",
+      "",
+      "\u001b[90m│                                    │\u001b[35D\u001b[39m",
+    ],
   },
   "modules": [
     {
+      "type": "custom",
+      "key": " ",
+      "format": " ",
+    },
+    {
+      "type": "custom",
+      "key": "{#90}{$1}╭───╮",
+      "format": "{#90}{$2}╭────────────────────────────────────╮",
+    },
+    {
       "type": "title",
+      "key": "{#90}{$1}│ {#35} {#90}│",
       "color": {
         "user": "green",
         "at": "red",
         "host": "blue",
       },
+      "format": "{$2}{$3}{6}{7}{8}",
     },
-    "separator",
-    "wm",
-    "shell",
-    "packages",
-    "memory",
-    "break",
+    {
+      "type": "custom",
+      "key": "{#90}{$1}├───┤",
+      "format": "{#90}{$2}├────────────────────────────────────┤",
+    },
+    {
+      "type": "wm",
+      "key": "{#90}{$1}│ {#35} {#90}│",
+      "format": "{$2}{$3}{pretty-name}",
+    },
+    {
+      "type": "shell",
+      "key": "{#90}{$1}│ {#35} {#90}│",
+      "format": "{$2}{$3}{pretty-name} {version}",
+    },
+    {
+      "type": "packages",
+      "key": "{#90}{$1}│ {#35} {#90}│",
+      "format": "{$2}{$3}{pacman} (pacman), {flatpak-all} (flatpak)",
+    },
+    {
+      "type": "memory",
+      "key": "{#90}{$1}│ {#35} {#90}│",
+      "format": "{$2}{$3}{used} / {total} ({percentage})",
+    },
+    {
+      "type": "custom",
+      "key": "{#90}{$1}│   │",
+      "format": "{$2}{$3}",
+    },
+    {
+      "type": "custom",
+      "key": "{#90}{$1}╰───╯",
+      "format": "{#90}{$2}╰────────────────────────────────────╯",
+    },
     {
       "type": "colors",
-      "key": "Colors",
-      "block": {
-        "range": [1, 6],
-      },
+      "key": " ",
+      "paddingLeft": 9,
     },
   ],
 }

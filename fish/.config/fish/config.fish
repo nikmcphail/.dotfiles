@@ -1,5 +1,5 @@
 function fish_greeting
-    fastfetch -c examples/8
+    fastfetch
 end
 
 set -x MANROFFOPT -c

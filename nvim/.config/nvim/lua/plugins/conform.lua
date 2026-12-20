@@ -11,6 +11,8 @@ return {
 			c = { "clang-format" },
 			cpp = { "clang-format" },
 			rust = { "rust-analyzer" },
+			json = { "prettier" },
+			jsonc = { "prettier" },
 		},
 		default_format_opts = {
 			lsp_format = "fallback",

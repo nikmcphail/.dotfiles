@@ -23,6 +23,7 @@ return {
 				"stylua",
 				"gersemi",
 				"clang-format",
+				"prettier",
 			},
 			run_on_start = true,
 		})

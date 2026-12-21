@@ -33,6 +33,9 @@ alias gp='git push'
 alias ga='git add'
 alias gd='git diff'
 
+# Neovim Alias
+alias nv='nvim'
+
 alias update='sudo cachyos-rate-mirrors && sudo pacman -Syu'
 alias mirror='sudo cachyos-rate-mirrors'
 alias cleanup='sudo pacman -Rns (pacman -Qtdq)'

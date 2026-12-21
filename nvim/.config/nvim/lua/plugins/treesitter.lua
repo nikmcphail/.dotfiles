@@ -7,6 +7,9 @@ return {
 				"lua",
 				"vim",
 				"vimdoc",
+				"rust",
+				"zig",
+				"json",
 			},
 		})
 	end,

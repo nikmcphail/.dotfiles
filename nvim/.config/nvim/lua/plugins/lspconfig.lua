@@ -14,6 +14,7 @@ return {
 				"fish_lsp",
 				"bashls",
 				"rust_analyzer",
+				"zls",
 			},
 			automatic_installation = true,
 		})

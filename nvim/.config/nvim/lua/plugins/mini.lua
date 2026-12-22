@@ -1,5 +1,4 @@
 return {
-	{ "nvim-mini/mini.pairs", version = false, opts = {} },
 	{ "nvim-mini/mini.ai", version = false, opts = {} },
 	{ "nvim-mini/mini.move", version = false, opts = {} },
 	{ "nvim-mini/mini.statusline", version = false, opts = {} },

@@ -19,3 +19,11 @@ vim.api.nvim_create_autocmd("TextYankPost", {
 		})
 	end,
 })
+
+vim.api.nvim_create_autocmd("LspAttach", {
+	group = vim.api.nvim_create_augroup("UserLspKeymaps", { clear = true }),
+	callback = function(ev)
+		vim.keymap.set("n", "gd", vim.lsp.buf.definition, { buf = ev.buf, silent = true, desc = "Goto definition" })
+		vim.keymap.set("n", "gD", vim.lsp.buf.declaration, { buf = ev.buf, silent = true, desc = "Goto declaration" })
+	end,
+})

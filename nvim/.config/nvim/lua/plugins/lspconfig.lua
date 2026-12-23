@@ -25,6 +25,7 @@ return {
 				"gersemi",
 				"clang-format",
 				"prettier",
+				"zlint",
 			},
 			run_on_start = true,
 		})

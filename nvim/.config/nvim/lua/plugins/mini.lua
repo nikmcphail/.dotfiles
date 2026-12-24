@@ -117,6 +117,7 @@ return {
           -- Leader key groups
           { mode = "n", keys = "<Leader>b", desc = "+Buffer" },
           { mode = "n", keys = "<Leader>f", desc = "+Find" },
+          { mode = "n", keys = "<Leader>t", desc = "+Toggle" },
         },
 
         window = {

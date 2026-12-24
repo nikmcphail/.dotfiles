@@ -13,4 +13,9 @@ return {
       "rcarriga/nvim-notify",
     },
   },
+  {
+    "folke/twilight.nvim",
+    keys = { { "<leader>tt", "<cmd>Twilight<cr>", desc = "Toggle Twilight" } },
+    opts = { expand = { "function", "method" } },
+  },
 }

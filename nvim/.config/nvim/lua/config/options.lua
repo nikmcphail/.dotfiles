@@ -30,7 +30,7 @@ vim.o.relativenumber = true
 vim.o.cursorlineopt  = 'screenline,number' -- Show cursor line per screen line
 
 vim.o.fillchars      = 'eob: ,fold:╌'
-vim.o.listchars      = 'extends:…,nbsp:␣,precedes:…,tab:> '
+vim.o.listchars      = 'extends:…,nbsp:␣,precedes:…,tab:› '
 
 vim.o.foldlevel      = 10                    -- Fold nothing by default; set to 0 or 1 to fold
 vim.o.foldmethod     = 'indent'              -- Fold based on indent level
@@ -53,4 +53,6 @@ vim.o.virtualedit    = 'block'               -- Allow going past end of line in 
 vim.o.iskeyword      = '@,48-57,_,192-255,-' -- Treat dash as `word` textobject part
 
 vim.o.formatlistpat  = [[^\s*[0-9\-\+\*]\+[\.\)]*\s\+]]
+
+vim.o.termguicolors = true
 -- stylua: ignore end

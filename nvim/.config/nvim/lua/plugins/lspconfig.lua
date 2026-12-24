@@ -6,6 +6,12 @@ return {
 		{ "mason-org/mason.nvim", opts = {} },
 		"neovim/nvim-lspconfig",
 		"WhoIsSethDaniel/mason-tool-installer.nvim",
+		{
+			"artemave/workspace-diagnostics.nvim",
+			opts = {
+				filetypes = {},
+			},
+		},
 	},
 	config = function()
 		require("mason-lspconfig").setup({
@@ -28,6 +34,17 @@ return {
 				"zlint",
 			},
 			run_on_start = true,
+		})
+
+		vim.lsp.config("*", {
+			on_attach = function(client, bufnr)
+				-- some clients support workspace diagnostics natively
+				if client:supports_method("workspace/diagnostic", bufnr) then
+					vim.lsp.buf.workspace_diagnostics({ client_id = client.id })
+				else
+					require("workspace-diagnostics").populate_workspace_diagnostics(client, bufnr)
+				end
+			end,
 		})
 	end,
 }

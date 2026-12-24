@@ -18,7 +18,11 @@ return {
 			lsp_format = "fallback",
 		},
 		format_on_save = { timeout_ms = 500 },
-		formatters = {},
+		formatters = {
+			stylua = {
+				prepend_args = { "--indent-type", "Spaces", "--indent-width", "2" },
+			},
+		},
 	},
 	init = function()
 		vim.o.formatexpr = "v:lua.require'conform'.formatexpr()"

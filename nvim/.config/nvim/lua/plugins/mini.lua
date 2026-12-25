@@ -86,6 +86,39 @@ return {
       })
     end,
   },
+  {
+    "nvim-mini/mini.pick",
+    version = false,
+    dependencies = {
+      "nvim-mini/mini.extra",
+      "nvim-mini/mini.icons",
+    },
+    keys = {
+      { "<leader>ff", "<cmd>Pick files<cr>", desc = "Find files" },
+      { "<leader>fg", "<cmd>Pick grep_live<cr>", desc = "Live grep" },
+      { "<leader>fb", "<cmd>Pick buffers<cr>", desc = "Find buffers" },
+      { "<leader>fh", "<cmd>Pick help<cr>", desc = "Find help tags" },
+      { "<leader>fr", "<cmd>Pick resume<cr>", desc = "Resume last picker" },
+      { "<leader>fd", "<cmd>Pick diagnostic<cr>", desc = "Find diagnostics" },
+      { "<leader>fs", "<cmd>Pick lsp scope='document_symbol'<cr>", desc = "Document symbols" },
+      { "<leader>fS", "<cmd>Pick lsp scope='workspace_symbol_live'<cr>", desc = "Workspace symbols" },
+      { "<leader>fl", "<cmd>Pick buf_lines scope='current'<cr>", desc = "Find lines in buffer" },
+      { "<leader>fc", "<cmd>Pick git_commits<cr>", desc = "Git commits" },
+    },
+    config = function()
+      local pick = require("mini.pick")
+      require("mini.extra").setup()
+
+      pick.setup({
+        delay = {
+          async = 10,
+          busy = 50,
+        },
+      })
+
+      vim.ui.select = pick.ui_select
+    end,
+  },
   { "nvim-mini/mini.starter", version = false, opts = {} },
   {
     "nvim-mini/mini.clue",

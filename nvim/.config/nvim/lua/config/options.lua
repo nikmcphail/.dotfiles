@@ -29,13 +29,15 @@ vim.o.relativenumber = true
 
 vim.o.cursorlineopt  = 'screenline,number' -- Show cursor line per screen line
 
-vim.o.fillchars      = 'eob: ,fold:╌'
+vim.o.fillchars      = 'eob: '
 vim.o.listchars      = 'extends:…,nbsp:␣,precedes:…,tab:› '
 
-vim.o.foldlevel      = 10                    -- Fold nothing by default; set to 0 or 1 to fold
+vim.o.foldcolumn     = '1'
+vim.o.foldlevel      = 99                    -- Fold nothing by default; set to 0 or 1 to fold
 vim.o.foldmethod     = 'indent'              -- Fold based on indent level
 vim.o.foldnestmax    = 10                    -- Limit number of fold levels
 vim.o.foldtext       = ''                    -- Show text under fold with its highlighting
+vim.o.foldenable     = true
 
 vim.o.autoindent     = true                  -- Use auto indent
 vim.o.expandtab      = true                  -- Convert tabs to spaces

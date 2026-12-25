@@ -36,6 +36,9 @@ alias gd='git diff'
 # Neovim Alias
 alias nv='nvim'
 
+# Zig Aliases
+alias zb='zig build'
+
 alias update='sudo cachyos-rate-mirrors && sudo pacman -Syu'
 alias mirror='sudo cachyos-rate-mirrors'
 alias cleanup='sudo pacman -Rns (pacman -Qtdq)'

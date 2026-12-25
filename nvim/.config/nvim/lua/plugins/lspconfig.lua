@@ -36,6 +36,15 @@ return {
       run_on_start = true,
     })
 
+    vim.lsp.config("bashls", {
+      filetypes = { "bash", "sh", "zsh" },
+      settings = {
+        bashIdle = {
+          globPattern = vim.env.GLOB_PATTERN or "*@(.sh|.inc|.bash|.command|.zsh|zshrc|.zshrc)",
+        },
+      },
+    })
+
     vim.lsp.config("*", {
       on_attach = function(client, bufnr)
         -- some clients support workspace diagnostics natively

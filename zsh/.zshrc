@@ -1,4 +1,4 @@
-# Greeting (runs once on interactive shell startup)
+# Greeting
 if [[ -o interactive ]]; then
     fastfetch
 fi
@@ -49,9 +49,13 @@ alias mirror='sudo cachyos-rate-mirrors'
 alias cleanup='sudo pacman -Rns $(pacman -Qtdq)'
 alias jctl='journalctl -p 3 -xb'
 
-# Initialize Zoxide and Starship (must stay near the bottom)
+autoload -Uz edit-command-line
+zle -N edit-command-line
+bindkey '^O' edit-command-line
+
 eval "$(zoxide init zsh)"
 eval "$(starship init zsh)"
+eval "$(fzf --zsh)"
 
 # Options
 setopt append_history

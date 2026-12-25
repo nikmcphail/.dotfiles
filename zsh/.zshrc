@@ -53,6 +53,8 @@ autoload -Uz edit-command-line
 zle -N edit-command-line
 bindkey '^O' edit-command-line
 
+bindkey ' ' magic-space
+
 eval "$(zoxide init zsh)"
 eval "$(starship init zsh)"
 eval "$(fzf --zsh)"

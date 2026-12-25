@@ -55,9 +55,15 @@ bindkey '^O' edit-command-line
 
 bindkey ' ' magic-space
 
+bindkey -M viins -r '^['
+
 eval "$(zoxide init zsh)"
 eval "$(starship init zsh)"
 eval "$(fzf --zsh)"
+
+export FZF_DEFAULT_OPTS='
+  --layout=reverse
+'
 
 # Options
 setopt append_history

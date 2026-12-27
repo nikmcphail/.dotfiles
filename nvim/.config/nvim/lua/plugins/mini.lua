@@ -2,6 +2,7 @@ return {
   { "nvim-mini/mini.ai", version = false, opts = {} },
   { "nvim-mini/mini.move", version = false, opts = {} },
   { "nvim-mini/mini.indentscope", version = false, opts = {} },
+  { "nvim-mini/mini.cursorword", version = false, opts = {} },
   {
     "nvim-mini/mini.statusline",
     version = false,

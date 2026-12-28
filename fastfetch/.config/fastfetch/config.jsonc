@@ -12,8 +12,8 @@
       "keys": "magenta",
     },
     "size": {
-      "ndigits": 0,
-      "maxPrefix": "MB",
+      "ndigits": 1,
+      "maxPrefix": "GB",
     },
     "key": {
       "type": "string",
@@ -65,6 +65,12 @@
       "type": "packages",
       "key": "{#90}{$1}│ {#35} {#90}│",
       "format": "{$2}{$3}{pacman} (pacman), {flatpak-all} (flatpak)",
+    },
+    {
+      "type": "disk",
+      "folders": "/",
+      "key": "{#90}{$1}│ {#35}  {#90}│",
+      "format": "{$2}{$3}{size-used} / {size-total} ({size-percentage})",
     },
     {
       "type": "memory",

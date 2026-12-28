@@ -3,6 +3,8 @@ vim.o.mouse          = 'a'                              -- Enable mouse
 vim.o.mousescroll    = 'ver:25,hor:6'                   -- Customize mouse scroll
 vim.o.switchbuf      = 'usetab'                         -- Use already opened buffers when switching
 vim.o.undofile       = true                             -- Enable persistent undo
+vim.o.sidescrolloff  = 0
+vim.o.sidescroll     = 1
 
 vim.o.shada          = "'100,<50,s10,:1000,/100,@100,h" -- Limit ShaDa file (for startup)
 

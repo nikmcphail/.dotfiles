@@ -50,8 +50,6 @@ hl.config({
 
     blur = {
       enabled = true,
-      ---@diagnostic disable-next-line: assign-type-mismatch
-      variant = "prism",
       size = 2,
       passes = 2,
     },

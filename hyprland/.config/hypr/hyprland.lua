@@ -54,6 +54,8 @@ hl.config({
       size = 2,
       passes = 2,
     },
+
+    dim_special = 0.8,
   },
 
   animations = {

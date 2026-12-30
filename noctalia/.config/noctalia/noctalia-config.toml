@@ -212,7 +212,7 @@ source = "wallpaper"
 wallpaper_scheme = "m3-tonal-spot"
 
     [theme.templates]
-    builtin_ids = [ "btop", "cava", "gtk3", "gtk4", "kitty", "luciole", "qt", "umbriel" ]
+    builtin_ids = [ "btop", "cava", "gtk3", "gtk4", "hyprland", "kitty", "luciole", "qt" ]
     community_ids = [ "spicetify", "discord", "gimp", "neovim" ]
 
         [theme.templates.user.actone]
@@ -227,13 +227,13 @@ transition = [ "crt" ]
     enabled = false
 
     [wallpaper.default]
-    path = "/home/nik/Pictures/Wallpapers/Dune_Part_Two_1.png"
+    path = "/home/nik/Pictures/Wallpapers/Blade_Runner_2049_3.png"
 
     [wallpaper.last]
-    path = "/home/nik/Pictures/Wallpapers/Dune_Part_Two_1.png"
+    path = "/home/nik/Pictures/Wallpapers/Blade_Runner_2049_3.png"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/nik/Pictures/Wallpapers/Dune_Part_Two_1.png"
+    path = "/home/nik/Pictures/Wallpapers/Blade_Runner_2049_3.png"
 
 [weather]
 unit = "imperial"

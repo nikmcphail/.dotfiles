@@ -36,6 +36,19 @@ return {
       run_on_start = true,
     })
 
+    vim.lsp.config("lua_ls", {
+      settings = {
+        Lua = {
+          diagnostics = {
+            globals = { "hl" },
+          },
+          workspace = {
+            checkThirdParty = false,
+          },
+        },
+      },
+    })
+
     vim.lsp.config("bashls", {
       filetypes = { "bash", "sh", "zsh" },
       settings = {

@@ -38,6 +38,7 @@ hl.config({
     fullscreen_on_one_column = false,
     column_width = 0.5,
     focus_fit_method = 1,
+    explicit_column_widths = "0.5, 0.75, 1.0",
   },
 
   render = {

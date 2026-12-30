@@ -29,7 +29,7 @@ hl.config({
     gaps_in = 2,
     gaps_out = 2,
     border_size = 2,
-    resize_on_border = true,
+    resize_on_border = false,
     allow_tearing = false,
     layout = "scrolling",
   },

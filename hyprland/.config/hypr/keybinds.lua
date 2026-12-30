@@ -16,8 +16,34 @@ hl.bind(mainMod .. " + Space", hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
 hl.bind(mainMod .. " + Q", hl.dsp.exec_cmd("noctalia msg panel-toggle ashur-d/wallpaper-widget:hub"))
 hl.bind(mainMod .. " + M", hl.dsp.window.fullscreen({ mode = "fullscreen", action = "toggle" }))
-hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({ mode = "maximized", action = "toggle" }))
 hl.bind("Print", hl.dsp.exec_cmd("noctalia msg screenshot-region"))
+
+-- Track maximized state per window address so toggling back restores 0.5 width
+local maximized_windows = {}
+
+hl.bind(mainMod .. " + F", function()
+  local win = hl.get_active_window()
+  if not win or not win.address then
+    return
+  end
+
+  if maximized_windows[win.address] then
+    maximized_windows[win.address] = nil
+    hl.dispatch(hl.dsp.layout("colresize 0.5"))
+  else
+    maximized_windows[win.address] = true
+    -- Uncomment the next line if you also want stacked windows to break into their own column first:
+    -- hl.dispatch(hl.dsp.layout("expel"))
+    hl.dispatch(hl.dsp.layout("colresize 1.0"))
+  end
+end)
+
+-- Clean up state when a window closes
+hl.on("window.close", function(win)
+  if win and win.address then
+    maximized_windows[win.address] = nil
+  end
+end)
 
 -- Widen / shrink current column in scrolling layout
 hl.bind(mainMod .. " + equal", hl.dsp.layout("colresize +0.1"), { repeating = true })

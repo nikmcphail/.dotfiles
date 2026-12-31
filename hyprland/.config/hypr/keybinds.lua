@@ -2,58 +2,83 @@ local terminal = "kitty"
 local fileManager = "luciole"
 local menu = "noctalia msg panel-toggle launcher"
 
-local mainMod = "SUPER" -- Sets "Windows" key as main modifier
+local mainMod = "SUPER"
 
+-- Core Apps & Session
 hl.bind(mainMod .. " + Return", hl.dsp.exec_cmd(terminal))
+hl.bind(mainMod .. " + Space", hl.dsp.exec_cmd(menu))
+hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
 hl.bind(mainMod .. " + W", hl.dsp.window.close())
 hl.bind(
-  mainMod .. "+ SHIFT + M",
-  hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'")
+  mainMod .. " + SHIFT + E",
+  hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch exit")
 )
-hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
-hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
-hl.bind(mainMod .. " + Space", hl.dsp.exec_cmd(menu))
-hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
-hl.bind(mainMod .. " + Q", hl.dsp.exec_cmd("noctalia msg panel-toggle ashur-d/wallpaper-widget:hub"))
-hl.bind(mainMod .. " + F", hl.dsp.layout("colresize +conf"))
-hl.bind(mainMod .. " + M", hl.dsp.window.fullscreen({ mode = "fullscreen", action = "toggle" }))
 hl.bind("Print", hl.dsp.exec_cmd("noctalia msg screenshot-region"))
 
--- Widen / shrink current column in scrolling layout
-hl.bind(mainMod .. " + equal", hl.dsp.layout("colresize +0.1"), { repeating = true })
-hl.bind(mainMod .. " + minus", hl.dsp.layout("colresize -0.1"), { repeating = true })
-
--- Move focus with mainMod + arrow keys
-hl.bind(mainMod .. " + left", hl.dsp.focus({ direction = "left" }))
-hl.bind(mainMod .. " + right", hl.dsp.focus({ direction = "right" }))
-hl.bind(mainMod .. " + up", hl.dsp.focus({ direction = "up" }))
-hl.bind(mainMod .. " + down", hl.dsp.focus({ direction = "down" }))
-hl.bind(mainMod .. " + H", hl.dsp.focus({ direction = "left" }))
-hl.bind(mainMod .. " + L", hl.dsp.focus({ direction = "right" }))
+-- Focus Windows & Columns
+hl.bind(mainMod .. " + Left", hl.dsp.layout("focus l"))
+hl.bind(mainMod .. " + Right", hl.dsp.layout("focus r"))
+hl.bind(mainMod .. " + Up", hl.dsp.focus({ direction = "up" }))
+hl.bind(mainMod .. " + Down", hl.dsp.focus({ direction = "down" }))
+hl.bind(mainMod .. " + H", hl.dsp.layout("focus l"))
+hl.bind(mainMod .. " + L", hl.dsp.layout("focus r"))
 hl.bind(mainMod .. " + K", hl.dsp.focus({ direction = "up" }))
 hl.bind(mainMod .. " + J", hl.dsp.focus({ direction = "down" }))
-hl.bind(mainMod .. " + SHIFT + H", hl.dsp.layout("consume_or_expel prev"))
-hl.bind(mainMod .. " + SHIFT + L", hl.dsp.layout("consume_or_expel next"))
-hl.bind(mainMod .. " + SHIFT + K", hl.dsp.window.move({ direction = "up" }))
-hl.bind(mainMod .. " + SHIFT + J", hl.dsp.window.move({ direction = "down" }))
 
--- Switch workspaces with mainMod + [0-9]
--- Move active window to a workspace with mainMod + SHIFT + [0-9]
+-- Move Columns & Windows
+hl.bind(mainMod .. " + CTRL + Left", hl.dsp.layout("swapcol l"))
+hl.bind(mainMod .. " + CTRL + Right", hl.dsp.layout("swapcol r"))
+hl.bind(mainMod .. " + CTRL + H", hl.dsp.layout("swapcol l"))
+hl.bind(mainMod .. " + CTRL + L", hl.dsp.layout("swapcol r"))
+hl.bind(mainMod .. " + CTRL + Up", hl.dsp.window.move({ direction = "up" }))
+hl.bind(mainMod .. " + CTRL + Down", hl.dsp.window.move({ direction = "down" }))
+hl.bind(mainMod .. " + CTRL + K", hl.dsp.window.move({ direction = "up" }))
+hl.bind(mainMod .. " + CTRL + J", hl.dsp.window.move({ direction = "down" }))
+
+-- Column Sizing, Centering & Consume/Expel
+hl.bind(mainMod .. " + R", hl.dsp.layout("colresize +conf"))
+hl.bind(mainMod .. " + SHIFT + R", hl.dsp.layout("colresize -conf"))
+hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({ mode = "maximized", action = "toggle" }))
+hl.bind(mainMod .. " + SHIFT + F", hl.dsp.window.fullscreen({ mode = "fullscreen", action = "toggle" }))
+hl.bind(mainMod .. " + C", hl.dsp.layout("center"))
+hl.bind(mainMod .. " + Comma", hl.dsp.layout("consume_or_expel prev"))
+hl.bind(mainMod .. " + Period", hl.dsp.layout("consume_or_expel next"))
+hl.bind(mainMod .. " + Minus", hl.dsp.layout("colresize -0.1"))
+hl.bind(mainMod .. " + Equal", hl.dsp.layout("colresize +0.1"))
+
+-- Floating Windows
+hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
+hl.bind(mainMod .. " + mouse:272", hl.dsp.window.drag(), { mouse = true })
+hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize(), { mouse = true })
+
+-- Vertical Workspaces
+hl.bind(mainMod .. " + Page_Down", hl.dsp.focus({ workspace = "e+1" }))
+hl.bind(mainMod .. " + Page_Up", hl.dsp.focus({ workspace = "e-1" }))
+hl.bind(mainMod .. " + U", hl.dsp.focus({ workspace = "e+1" }))
+hl.bind(mainMod .. " + I", hl.dsp.focus({ workspace = "e-1" }))
+hl.bind(mainMod .. " + SHIFT + Page_Down", hl.dsp.window.move({ workspace = "e+1" }))
+hl.bind(mainMod .. " + SHIFT + Page_Up", hl.dsp.window.move({ workspace = "e-1" }))
+hl.bind(mainMod .. " + SHIFT + U", hl.dsp.window.move({ workspace = "e+1" }))
+hl.bind(mainMod .. " + SHIFT + I", hl.dsp.window.move({ workspace = "e-1" }))
+
+-- Workspace Numbers
 for i = 1, 10 do
-  local key = i % 10 -- 10 maps to key 0
+  local key = i % 10
   hl.bind(mainMod .. " + " .. key, hl.dsp.focus({ workspace = i }))
   hl.bind(mainMod .. " + SHIFT + " .. key, hl.dsp.window.move({ workspace = i }))
 end
 
--- Example special workspace (scratchpad)
-hl.bind(mainMod .. " + S", hl.dsp.workspace.toggle_special("magic"))
-hl.bind(mainMod .. " + SHIFT + S", hl.dsp.window.move({ workspace = "special:magic" }))
+-- Scratchpad
+hl.bind(mainMod .. " + S", hl.dsp.workspace.toggle_special("scratchpad"))
+hl.bind(mainMod .. " + SHIFT + S", hl.dsp.window.move({ workspace = "special:scratchpad" }))
 
--- Move/resize windows with mainMod + LMB/RMB and dragging
-hl.bind(mainMod .. " + mouse:272", hl.dsp.window.drag(), { mouse = true })
-hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize(), { mouse = true })
+-- Scroll Wheel Navigation
+-- hl.bind(mainMod .. " + mouse_down", hl.dsp.focus({ workspace = "e+1" }))
+-- hl.bind(mainMod .. " + mouse_up", hl.dsp.focus({ workspace = "e-1" }))
+-- hl.bind(mainMod .. " + SHIFT + mouse_down", hl.dsp.layout("focus r"))
+-- hl.bind(mainMod .. " + SHIFT + mouse_up", hl.dsp.layout("focus l"))
 
--- Laptop multimedia keys for volume and LCD brightness
+-- Multimedia & Brightness Keys
 hl.bind(
   "XF86AudioRaiseVolume",
   hl.dsp.exec_cmd("wpctl set-volume -l 1 @DEFAULT_AUDIO_SINK@ 5%+"),
@@ -77,13 +102,15 @@ hl.bind(
 hl.bind("XF86MonBrightnessUp", hl.dsp.exec_cmd("brightnessctl -e4 -n2 set 5%+"), { locked = true, repeating = true })
 hl.bind("XF86MonBrightnessDown", hl.dsp.exec_cmd("brightnessctl -e4 -n2 set 5%-"), { locked = true, repeating = true })
 
--- Requires playerctl
-hl.bind("XF86AudioNext", hl.dsp.exec_cmd("playerctl next"), { locked = true })
-hl.bind("XF86AudioPause", hl.dsp.exec_cmd("playerctl play-pause"), { locked = true })
-hl.bind("XF86AudioPlay", hl.dsp.exec_cmd("playerctl play-pause"), { locked = true })
-hl.bind("XF86AudioPrev", hl.dsp.exec_cmd("playerctl previous"), { locked = true })
+-- hl.bind("XF86AudioNext", hl.dsp.exec_cmd("playerctl next"), { locked = true })
+-- hl.bind("XF86AudioPause", hl.dsp.exec_cmd("playerctl play-pause"), { locked = true })
+-- hl.bind("XF86AudioPlay", hl.dsp.exec_cmd("playerctl play-pause"), { locked = true })
+-- hl.bind("XF86AudioPrev", hl.dsp.exec_cmd("playerctl previous"), { locked = true })
 
 -- Scroll Overview
 hl.bind(mainMod .. " + Tab", function()
   hl.plugin.scrolloverview.overview("toggle all")
 end)
+
+-- Noctalia Wallpaper Carousel (breaks sometimes?)
+hl.bind(mainMod .. " + Q", hl.dsp.exec_cmd("noctalia msg panel-toggle ashur-d/wallpaper-widget:hub"))

@@ -21,6 +21,7 @@ hl.on("hyprland.start", function()
   hl.exec_cmd(
     "sh -c 'until noctalia msg notification-dnd-status >/dev/null 2>&1; do sleep 0.5; done; noctalia msg notification-dnd-set on'"
   )
+  hl.exec_cmd("hyprpm reload")
 end)
 
 -- See https://wiki.hypr.land/configuring/core/advanced-configuration/permissions/
@@ -42,7 +43,12 @@ hl.config({
     fullscreen_on_one_column = false,
     column_width = 0.5,
     focus_fit_method = 1,
+    follow_focus = 1,
+    follow_min_visible = 0.4,
     explicit_column_widths = "0.5, 0.75, 1.0",
+    wrap_focus = false,
+    wrap_swapcol = false,
+    direction = "right",
   },
 
   render = {
@@ -53,10 +59,17 @@ hl.config({
     rounding = 0,
     rounding_power = 1,
 
+    shadow = {
+      enabled = true,
+      range = 12,
+      render_power = 3,
+    },
+
     blur = {
       enabled = true,
-      size = 2,
+      size = 4,
       passes = 2,
+      vibrancy = 0.1696,
     },
 
     dim_special = 0.8,

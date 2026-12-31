@@ -1,0 +1,22 @@
+{
+  "Minimal Zig build.zig": {
+    "prefix": "mbuild",
+    "body": [
+      "const target = b.standardTargetOptions(.{});",
+      "const optimize = b.standardOptimizeOption(.{});",
+      "",
+      "const bin = b.addExecutable(.{",
+      "    .name = \"${1:app}\",",
+      "    .root_module = b.createModule(.{",
+      "        .root_source_file = b.path(\"${2:src/main.zig}\"),",
+      "        .target = target,",
+      "        .optimize = optimize,",
+      "    }),",
+      "});",
+      "",
+      "b.installArtifact(bin);",
+      "$0"
+    ],
+    "description": "Minimal Zig executable build.zig boilerplate"
+  }
+}

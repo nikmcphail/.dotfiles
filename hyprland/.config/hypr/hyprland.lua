@@ -17,6 +17,10 @@ hl.monitor({
 -- See https://wiki.hypr.land/configuring/core/autostart/
 hl.on("hyprland.start", function()
   hl.exec_cmd("noctalia")
+  hl.exec_cmd("kitty")
+  hl.exec_cmd(
+    "sh -c 'until noctalia msg notification-dnd-status >/dev/null 2>&1; do sleep 0.5; done; noctalia msg notification-dnd-set on'"
+  )
 end)
 
 -- See https://wiki.hypr.land/configuring/core/advanced-configuration/permissions/

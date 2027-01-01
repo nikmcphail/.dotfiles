@@ -3,6 +3,14 @@ hl.window_rule({
   name = "discord-wider-column",
   match = { class = "^(discord|vesktop|WebCord)$" },
   scrolling_width = 0.75,
+  workspace = "2 silent",
+})
+
+hl.window_rule({
+  name = "spotify-wider-column",
+  match = { class = "^(spotify)$" },
+  scrolling_width = 0.75,
+  workspace = "3 silent",
 })
 
 hl.window_rule({

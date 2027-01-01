@@ -11,7 +11,7 @@ hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
 hl.bind(mainMod .. " + W", hl.dsp.window.close())
 hl.bind(
   mainMod .. " + SHIFT + E",
-  hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch exit")
+  hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'")
 )
 hl.bind("Print", hl.dsp.exec_cmd("noctalia msg screenshot-region"))
 
@@ -26,14 +26,14 @@ hl.bind(mainMod .. " + K", hl.dsp.focus({ direction = "up" }))
 hl.bind(mainMod .. " + J", hl.dsp.focus({ direction = "down" }))
 
 -- Move Columns & Windows
-hl.bind(mainMod .. " + CTRL + Left", hl.dsp.layout("swapcol l"))
-hl.bind(mainMod .. " + CTRL + Right", hl.dsp.layout("swapcol r"))
-hl.bind(mainMod .. " + CTRL + H", hl.dsp.layout("swapcol l"))
-hl.bind(mainMod .. " + CTRL + L", hl.dsp.layout("swapcol r"))
-hl.bind(mainMod .. " + CTRL + Up", hl.dsp.window.move({ direction = "up" }))
-hl.bind(mainMod .. " + CTRL + Down", hl.dsp.window.move({ direction = "down" }))
-hl.bind(mainMod .. " + CTRL + K", hl.dsp.window.move({ direction = "up" }))
-hl.bind(mainMod .. " + CTRL + J", hl.dsp.window.move({ direction = "down" }))
+hl.bind(mainMod .. " + SHIFT + Left", hl.dsp.layout("swapcol l"))
+hl.bind(mainMod .. " + SHIFT + Right", hl.dsp.layout("swapcol r"))
+hl.bind(mainMod .. " + SHIFT + H", hl.dsp.layout("swapcol l"))
+hl.bind(mainMod .. " + SHIFT + L", hl.dsp.layout("swapcol r"))
+hl.bind(mainMod .. " + SHIFT + Up", hl.dsp.window.move({ direction = "up" }))
+hl.bind(mainMod .. " + SHIFT + Down", hl.dsp.window.move({ direction = "down" }))
+hl.bind(mainMod .. " + SHIFT + K", hl.dsp.window.move({ direction = "up" }))
+hl.bind(mainMod .. " + SHIFT + J", hl.dsp.window.move({ direction = "down" }))
 
 -- Column Sizing, Centering & Consume/Expel
 hl.bind(mainMod .. " + R", hl.dsp.layout("colresize +conf"))
